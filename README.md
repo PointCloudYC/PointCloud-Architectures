@@ -1,4 +1,7 @@
 # Point Cloud Architectures - implementations
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 Implementation of SOTA Point Cloud Deep Learning Networks Using TensorFlow(TF) 2 or Pytorch
 
 Inspired by [Machine-Learning-Tokyo/CNN-Architectures](https://github.com/Machine-Learning-Tokyo/CNN-Architectures), this repo is to show how to implement SOTA point cloud deep learning-based networks with the tensorflow.keras Functional API based on the original paper. For each architecture there is:
@@ -35,3 +38,7 @@ Inspired by [Machine-Learning-Tokyo/CNN-Architectures](https://github.com/Machin
 
 ## RandLA-Net
 - [QingyongHu/RandLA-Net)](https://github.com/QingyongHu/RandLA-Net), official implementation in TF 1.
+
+## License
+
+Original work and modifications in this repository are licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`; source-available, not OSI Open Source). All text and data mining (TDM) rights under EU Directive 2019/790 Art. 4(3) and equivalent laws are reserved against Excluded Parties, while independent non-Excluded users retain ephemeral session rights under Section 2(d). Commits published prior to the adoption of `MITNC-1.1` remain governed by the repository's earlier MIT License.
